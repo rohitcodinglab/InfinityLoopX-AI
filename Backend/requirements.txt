@@ -6,3 +6,4 @@ groq
 PyJWT
 pwdlib[argon2]
 email-validator
+psycopg2-binary
